@@ -1,21 +1,18 @@
-## Hi, I'm Bryce! Welcome to my GitHub Profile!👋
-I’m a student-athlete at the University of Notre Dame studying Business with a growing focus on data science, technology, and AI. As a member of Notre Dame Football, I’ve learned to approach challenges with discipline, curiosity, and a team-first mindset.
+# Hi, I'm Bryce Young 👋
 
-I’m interested in using data to better understand problems and develop practical solutions that make real-world impact. Through my coursework and personal projects, I’m continuing to build my skills in: 
-- Python
-- R Studio
-- Data analysis and visualization
-- Statistical modeling.
+Notre Dame student-athlete (football, defensive end) studying business with a
+**Data Science minor**. I like turning messy data into tools people can actually use,
+especially in sports performance and business.
 
-## My goals this semester include:
-- Build 3 apps in my portfolio
-- Learn machine learning models
-- Learn how to clean and tidy up data
-- Combine my background in business with technical and analytical skills to explore the intersection of data, AI, and entrepreneurship. This GitHub documents that journey and the projects I build along the way.
+## 🛠 Skills
+- **Python:** pandas, scikit-learn, matplotlib
+- **Machine learning:** decision trees, k-means, hierarchical clustering, PCA
+- **Apps:** interactive Streamlit dashboards, deployed on Streamlit Community Cloud
+- **Data cleaning:** tidy data principles, handling missing values
 
-## Current Projects
-- Data Science Portfolio
-- Streamlit App 
+## 📂 Portfolio
+👉 [YOUNG-Data-Science-Portfolio](https://github.com/byoung24-afk/YOUNG-Data-Science-Portfolio)
+
 
 ## Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/bryce-young-a861543a1/)
